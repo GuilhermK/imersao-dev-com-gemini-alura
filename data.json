@@ -1,0 +1,250 @@
+[
+    {
+        "nome": "Valorant",
+        "descrição": "Tiro tático 5v5 onde a criatividade é sua maior arma. Ideal para computadores de entrada.",
+        "ano": "2020",
+        "link": "https://www.pcgamebenchmark.com/valorant-system-requirements",
+        "imagem": "https://imgs.search.brave.com/zkvQsv9bDCrmIsVZUaXDmtgI7u6pRxzGTZKtPKrQPcc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlptUXdNalEy/WlRVdFptTTVNQzAw/TVRka0xXSXhZemd0/T0RVMU56UTRaamc0/Tm1NeFhrRXlYa0Zx/Y0djQC5qcGc",
+        "tags": ["Tiro Tático", "5v5", "Competitivo", "Free-to-Play", "Esportes Eletrônicos"]
+    },
+    {
+        "nome": "Genshin Impact",
+        "descrição": "RPG de ação de mundo aberto no mundo de Teyvat. Roda bem em computadores de entrada a intermediários.",
+        "ano": "2020",
+        "link": "https://www.pcgamebenchmark.com/genshin-impact-system-requirements",
+        "imagem": "https://imgs.search.brave.com/G4sQeXtQ0TtSJQuqvF9v_VIfYhNbzKVL6daifk5WYGQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpqUTRZVFpp/Tm1RdFpEWmpOUzAw/TURKakxXSmxaVGN0/T1RCbE56UXlOamt6/WlRWalhrRXlYa0Zx/Y0djQC5qcGc",
+        "tags": ["RPG de Ação", "Mundo Aberto", "Gacha", "Free-to-Play", "Fantasia"]
+    },
+    {
+        "nome": "Counter-Strike 2",
+        "descrição": "A evolução do clássico FPS, com gráficos e jogabilidade aprimorados. Requer um computador intermediário.",
+        "ano": "2023",
+        "link": "https://www.pcgamebenchmark.com/counter-strike-2-system-requirements",
+        "imagem": "https://imgs.search.brave.com/CMeu7QwiwAshTVtXwOJKirHfYH8nCQbJzHA-NzqtUOc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QllqZGxaalps/TVRRdE1UUXdOUzAw/TVRCakxXRTNZalF0/TTJZM05qUTVaV0V6/TXpSbVhrRXlYa0Zx/Y0djQC5qcGc",
+        "tags": ["Tiro em Primeira Pessoa", "Competitivo", "Tático", "Esportes Eletrônicos", "PC Gaming"]
+    },
+    {
+        "nome": "Marvel Rivals",
+        "descrição": "Tiro JxJ em equipe com heróis da Marvel e cenários destrutíveis. Previsto para computadores intermediários a high-end.",
+        "ano": "2025 (previsto)",
+        "link": "https://www.pcgamebenchmark.com/marvel-rivals-system-requirements",
+        "imagem": "https://imgs.search.brave.com/5jh0lfHm-ygjornCTOyE7iWY5QflqRv20L2OD65dwKI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcHQvdGh1bWIv/ZC9kMS9Ncml2YWxz/LnBuZy81MTJweC1N/cml2YWxzLnBuZw",
+        "tags": ["Tiro em Equipe", "Super-Heróis", "JxJ", "6v6", "Cenários Destrutíveis"]
+    },
+    {
+        "nome": "League of Legends",
+        "descrição": "MOBA 5v5 onde equipes se enfrentam para destruir a base inimiga. Perfeito para computadores de entrada.",
+        "ano": "2009",
+        "link": "https://www.pcgamebenchmark.com/league-of-legends-system-requirements",
+        "imagem": "https://imgs.search.brave.com/L6P14fmaW9E1p6kCdkJoD4J_iIJaZTeXV0Z6kyDYmrs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpUQmtaalJs/WVdFdE1XWmxOaTAw/TXpjMUxXRm1ZVGN0/TlRObE9XSmhObUV6/TXpVMlhrRXlYa0Zx/Y0djQC5qcGc",
+        "tags": ["MOBA", "Estratégia", "5v5", "Competitivo", "Free-to-Play"]
+    },
+    {
+        "nome": "Overwatch 2",
+        "descrição": "Tiro em equipe 5v5 com heróis de habilidades únicas. Otimizado para computadores de entrada a intermediários.",
+        "ano": "2022",
+        "link": "https://www.pcgamebenchmark.com/overwatch-2-system-requirements",
+        "imagem": "https://imgs.search.brave.com/VV6BESJc_Yy5UnVGGtRhohSRZm_N0M0HNOKzZt738WY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk9HTXhPRFZt/TkRndFpHRTFZeTAw/WTJWbExUazNaVE10/WXpVNVlUY3hPRGhp/TnpNeFhrRXlYa0Zx/Y0djQC5qcGc",
+        "tags": ["Tiro em Equipe", "5v5", "Heróis", "Free-to-Play", "Ação Rápida"]
+    },
+  {
+    "nome": "Cyberpunk 2077",
+    "descrição": "RPG de ação em Night City. Para uma boa experiência, é recomendado um computador high-end, especialmente com Ray Tracing.",
+    "ano": "2020",
+    "link": "https://www.pcgamebenchmark.com/cyberpunk-2077-system-requirements",
+    "imagem": "https://imgs.search.brave.com/8yAfhI0i9xLpTppd1sPxeyJURXwlbffIAwfI4PDImVM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcHQvdGh1bWIv/Zi9mNy9DeWJlcnB1/bmtfMjA3N19jYXBh/LnBuZy81MTJweC1D/eWJlcnB1bmtfMjA3/N19jYXBhLnBuZw",
+    "tags": ["RPG de Ação", "Mundo Aberto", "Requer GPU High-End", "Ficção Científica", "Gráficos Pesados"]
+  },
+  {
+    "nome": "Elden Ring",
+    "descrição": "RPG de ação desafiador em um mundo de fantasia épico. Exige um computador intermediário a high-end para rodar bem.",
+    "ano": "2022",
+    "link": "https://www.pcgamebenchmark.com/elden-ring-system-requirements",
+    "imagem": "https://imgs.search.brave.com/irG-1aCgi236RoJsi-kH4u0TO_nXbIMkJmDnVxnwDDY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpHUXhNall5/T1RVdE5qWXlNQzAw/TnpkbUxXSTRZbVl0/TURoaU9EVTNOamM1/WkRKa1hrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["Aventura", "RPG Fantasia", "Soulslike", "Requer SSD", "Console e PC"]
+  },
+  {
+    "nome": "Baldur's Gate 3",
+    "descrição": "RPG tático no universo de D&D com foco narrativo. É um jogo pesado, ideal para computadores high-end.",
+    "ano": "2023",
+    "link": "https://www.pcgamebenchmark.com/baldurs-gate-3-system-requirements",
+    "imagem": "https://imgs.search.brave.com/RdiS1jRsRyecQhGmFary8sPA6ZWCE4y9hkU0L6aZH_M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvZW4vdGh1bWIv/MS8xMi9CYWxkdXIl/MjdzX0dhdGVfM19j/b3Zlcl9hcnQuanBn/LzUxMnB4LUJhbGR1/ciUyN3NfR2F0ZV8z/X2NvdmVyX2FydC5q/cGc",
+    "tags": ["RPG Tático", "D&D", "Baseado em Turnos", "Multiplayer Cooperativo", "Requer CPU Forte"]
+  },
+  {
+    "nome": "Red Dead Redemption 2",
+    "descrição": "Épico de faroeste com um mundo aberto detalhado. Para aproveitar os gráficos, um PC intermediário a high-end é necessário.",
+    "ano": "2018",
+    "link": "https://www.pcgamebenchmark.com/red-dead-redemption-2-system-requirements",
+    "imagem": "https://imgs.search.brave.com/-U6dt30Zyg7LA7duSCiizHUqafszgnIC-TeFfDwaUks/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXQuY29t/L3cvZnVsbC9iL2Ev/NC83MDg1OS0xNDQw/eDI1NjAtc2Ftc3Vu/Zy1oZC1yZWQtZGVh/ZC1yZWRlbXB0aW9u/LXdhbGxwYXBlci1w/aG90by5qcGc",
+    "tags": ["Faroeste", "Mundo Aberto", "História Imersiva", "Gráficos Pesados", "PC e Consoles"]
+  },
+  {
+    "nome": "God of War Ragnarök",
+    "descrição": "A saga nórdica de Kratos e Atreus continua. No PC, espera-se que exija uma máquina intermediária a high-end.",
+    "ano": "2022",
+    "link": "https://www.pcgamebenchmark.com/god-of-war-ragnarok-system-requirements",
+    "imagem": "https://imgs.search.brave.com/7eb_32fe00mJIb9-GYJSuttuznw8ebqKJyZgxxyAvmk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcHQvdGh1bWIv/YS9hNS9Hb2Rfb2Zf/V2FyX1JhZ25hciVD/MyVCNmtfY2FwYS5q/cGcvNTEycHgtR29k/X29mX1dhcl9SYWdu/YXIlQzMlQjZrX2Nh/cGEuanBn",
+    "tags": ["Ação/Aventura", "Mitologia Nórdica", "Combate Intenso", "Exclusivo PlayStation", "Single Player"]
+  },
+  {
+    "nome": "Microsoft Flight Simulator",
+    "descrição": "Simulador de voo hiper-realista que recria o planeta. É extremamente exigente, focado em computadores high-end.",
+    "ano": "2020",
+    "link": "https://www.pcgamebenchmark.com/microsoft-flight-simulator-system-requirements",
+    "imagem": "https://imgs.search.brave.com/obY3PTT6HfkO8_ur998-fTnQ79R4rDVe3I9lPSAWlxI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qll6Tm1OV0Uz/TWpVdE1UQTVaaTAw/Wm1Rd0xXRTJabUV0/WmpsbVlUZzJOVFEx/TkRFMFhrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["Simulação", "Realismo", "Exige RAM Alta", "Requer Internet Rápida", "PC Gaming"]
+  },
+  {
+    "nome": "Starfield",
+    "descrição": "RPG espacial massivo da Bethesda focado em exploração. Requer um PC intermediário a high-end, com SSD obrigatório.",
+    "ano": "2023",
+    "link": "https://www.pcgamebenchmark.com/starfield-system-requirements",
+    "imagem": "https://imgs.search.brave.com/lgrBMQwJSs35oZCX2a57kymJJiBrdvBytS_4fHcBQHw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcHQvdGh1bWIv/NC80My9DYXBhX2Rv/X2pvZ29fU3RhcmZp/ZWxkLmpwZy81MTJw/eC1DYXBhX2RvX2pv/Z29fU3RhcmZpZWxk/LmpwZw",
+    "tags": ["RPG", "Exploração Espacial", "Sci-Fi", "Otimizado para SSD", "Xbox/PC"]
+  },
+  {
+    "nome": "Diablo IV",
+    "descrição": "RPG de ação com loot e combate em um mundo sombrio. Roda bem em PCs intermediários, mas brilha em máquinas high-end.",
+    "ano": "2023",
+    "link": "https://www.pcgamebenchmark.com/diablo-iv-system-requirements",
+    "imagem": "https://imgs.search.brave.com/PWU_935ngLV5iB-HHeE6sW1ZRlhWK01uDdq0npkgy04/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlptTTJORGRs/TnpBdFpqVm1NQzAw/TWpJeUxUZzRZbUl0/TkdWaE5qTm1NVGN3/WkRZMFhrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["RPG de Ação", "Dungeon Crawler", "Loot Focado", "Online Permanente", "Grinding"]
+  },
+  {
+    "nome": "Forza Horizon 5",
+    "descrição": "Corrida arcade de mundo aberto no México com paisagens vibrantes. Ideal para computadores intermediários a high-end.",
+    "ano": "2021",
+    "link": "https://www.pcgamebenchmark.com/forza-horizon-5-system-requirements",
+    "imagem": "https://imgs.search.brave.com/0o732hsCTqGt2LyoZaUvIrssVbRW2p0wDZ3o0aNdnfU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcHQvdGh1bWIv/ZC9kYy9DYXBhX2Rl/X0ZvcnphX0hvcml6/b25fNS5qcGcvNTEy/cHgtQ2FwYV9kZV9G/b3J6YV9Ib3Jpem9u/XzUuanBn",
+    "tags": ["Corrida Arcade", "Mundo Aberto", "Gráficos 4K", "Otimizado Xbox", "Multiplayer Competitivo"]
+  },
+  {
+    "nome": "Resident Evil 4 Remake",
+    "descrição": "Reimaginação do clássico survival horror com jogabilidade refinada. Exige um PC intermediário para uma boa experiência.",
+    "ano": "2023",
+    "link": "https://www.pcgamebenchmark.com/resident-evil-4-remake-system-requirements",
+    "imagem": "https://imgs.search.brave.com/eNkRC9MHgnfhkkGXH5rIGlxnQ3uA93qRw5pQJR1nZvo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wc3Zl/cnNvLmNvbS5ici93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8w/NC9SZXNpZGVudC1F/dmlsLTQtUmVtYWtl/LUNhcGEud2VicA",
+    "tags": ["Survival Horror", "Ação em Terceira Pessoa", "Otimização Ray Tracing", "Terror", "Remake"]
+  },
+  {
+    "nome": "Hades",
+    "descrição": "Roguelite de ação na mitologia grega para escapar do Submundo. É muito leve, excelente para computadores de entrada.",
+    "ano": "2020",
+    "link": "https://www.pcgamebenchmark.com/hades-system-requirements",
+    "imagem": "https://imgs.search.brave.com/n7d6GEeW5Lb7AXswUtqCcBRRgBcQchpZ6SmlprEFvkA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcHQvdGh1bWIv/OC84MC9IYWRlc19j/YXBhLmpwZy81MTJw/eC1IYWRlc19jYXBh/LmpwZw",
+    "tags": ["Roguelite", "Ação Rápida", "Indie Game", "Baixo Requisito de Hardware", "Mitologia Grega"]
+  },
+  {
+    "nome": "Apex Legends",
+    "descrição": "Battle Royale rápido com Lendas de habilidades únicas. Bem otimizado, roda em PCs de entrada a intermediários.",
+    "ano": "2019",
+    "link": "https://www.pcgamebenchmark.com/apex-legends-system-requirements",
+    "imagem": "https://imgs.search.brave.com/jwJ2KPcSAC5pGbORTPNGD6fdCeVJz-l-LwAPcYSkUQM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvbW9i/aWxlLWdhbWUtY292/ZXItYXBleC1sZWdl/bmRzLXBob25lLWho/azliNnRzdmFuZHNr/a3UuanBn",
+    "tags": ["Battle Royale", "Tiro em Primeira Pessoa", "Esportes Eletrônicos", "Free-to-Play", "Multiplayer Online"]
+  },
+  {
+    "nome": "Doom Eternal",
+    "descrição": "FPS ultrarrápido e brutal contra as forças do inferno. Requer um computador intermediário para manter a fluidez.",
+    "ano": "2020",
+    "link": "https://www.pcgamebenchmark.com/doom-eternal-system-requirements",
+    "imagem": "https://imgs.search.brave.com/YMxegQZ47xD14DLu_bk2f-PKBJtYCIAHeLEnwfi0008/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcHQvdGh1bWIv/OC84MS9Eb29tX0V0/ZXJuYWxfY2FwYS5w/bmcvNTEycHgtRG9v/bV9FdGVybmFsX2Nh/cGEucG5n",
+    "tags": ["FPS", "Ação Intensa", "Requer CPU e GPU Média-Alta", "Combate Arenoso"]
+  },
+  {
+    "nome": "Hollow Knight",
+    "descrição": "Metroidvania 2D aclamado com arte desenhada à mão. Extremamente leve, perfeito para qualquer computador de entrada.",
+    "ano": "2017",
+    "link": "https://www.pcgamebenchmark.com/hollow-knight-system-requirements",
+    "imagem": "https://imgs.search.brave.com/6papWHXctUycIC0iCjVq4xCE6rOorb4spkvLwRp89W4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk9URmtNakJr/Wm1NdE16WmtPQzAw/TldWbUxXSXpNbVl0/T1RreVltVmlNVFZq/TldObVhrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["Metroidvania", "Plataforma 2D", "Jogo Indie", "Requisitos Leves", "Exploração"]
+  },
+  {
+    "nome": "Civilization VI",
+    "descrição": "Estratégia 4X de construção de impérios. Leve para começar, mas exige um PC intermediário em fases avançadas do jogo.",
+    "ano": "2016",
+    "link": "https://www.pcgamebenchmark.com/civilization-vi-system-requirements",
+    "imagem": "https://imgs.search.brave.com/7WrcHbFZJvDVztLwzdHnzg2NW8xZVtHc51mkXc2BZY4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk1HWXhNalF3/WVRNdFkyRXlPQzAw/TXprMExUZzJNV010/TWpnM09EVmhNV05q/T0dZeVhrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["Estratégia 4X", "Baseado em Turnos", "Construção de Impérios", "Exige Processamento Tardio"]
+  },
+  {
+    "nome": "The Witcher 3: Wild Hunt",
+    "descrição": "RPG massivo em um vasto mundo de fantasia medieval. Roda em PCs intermediários, mas um high-end revela sua beleza gráfica.",
+    "ano": "2015",
+    "link": "https://www.pcgamebenchmark.com/the-witcher-3-wild-hunt-system-requirements",
+    "imagem": "https://imgs.search.brave.com/zLWIwlEIm6GNcwlRnghuZLNqbRJhFU4J--899rMygBs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ob3ds/b25ndG9iZWF0LmNv/bS9nYW1lcy8xMDI3/MF9UaGVfV2l0Y2hl/cl8zX1dpbGRfSHVu/dC5qcGc_d2lkdGg9/NzYw",
+    "tags": ["RPG Ocidental", "Fantasia Medieval", "Mundo Aberto", "Gráficos Imersivos", "História Adulta"]
+  },
+  {
+    "nome": "Final Fantasy XVI",
+    "descrição": "RPG de ação épico com combate em tempo real. No PC, será um título exigente, mirando em máquinas high-end.",
+    "ano": "2023",
+    "link": "https://www.pcgamebenchmark.com/final-fantasy-xvi-system-requirements",
+    "imagem": "https://imgs.search.brave.com/48s5e4sxGsd87xQvML5JMyBaHXfSK7YpjDxizDaxQG8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1QlpEZzVNelUw/TkdRdE1qWTVNaTAw/WWpZMUxUZzRPR010/TURNMllXVTFORFUy/WWprelhrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["JRPG", "Ação em Tempo Real", "Exclusivo PS5 (Inicialmente)", "Efeitos Visuais Pesados", "Fantasia Épica"]
+  },
+  {
+    "nome": "Destiny 2",
+    "descrição": "Shooter looter multiplayer com elementos de MMO. É bem escalável, rodando em PCs de entrada a intermediários.",
+    "ano": "2017",
+    "link": "https://www.pcgamebenchmark.com/destiny-2-system-requirements",
+    "imagem": "https://imgs.search.brave.com/ua56SjK4s87IFIpgTwnsoqt0QqgaUTyjnXfqPWnf-AQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvZGVz/dGlueS0yLW1vYmls/ZS1nemMxeThibDBv/Y2J2dDhwLmpwZw",
+    "tags": ["Shooter Looter", "MMO Light", "Serviço ao Vivo", "Multiplayer Online", "Requer Conexão Constante"]
+  },
+  {
+    "nome": "Ghost of Tsushima",
+    "descrição": "Aventura de samurai em mundo aberto no Japão feudal. Requer um PC intermediário a high-end para a melhor experiência visual.",
+    "ano": "2020",
+    "link": "https://www.pcgamebenchmark.com/ghost-of-tsushima-directors-cut-system-requirements",
+    "imagem": "https://imgs.search.brave.com/qi2rZlquCyIumgEiijYTy2eNODzsFl6eHaizeGrQpeQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YXByb3h5LnR2dHJv/cGVzLm9yZy93aWR0/aC8xMjAwL2h0dHBz/Oi8vc3RhdGljLnR2/dHJvcGVzLm9yZy9w/bXdpa2kvcHViL2lt/YWdlcy9naG9zdG9m/dHN1c2hpbWEucG5n",
+    "tags": ["Aventura", "Stealth", "Mundo Aberto", "Japão Feudal", "Exclusivo Sony"]
+  },
+  {
+    "nome": "Minecraft",
+    "descrição": "Sandbox de sobrevivência e construção com blocos. Extremamente leve, roda em praticamente qualquer computador de entrada.",
+    "ano": "2011",
+    "link": "https://www.pcgamebenchmark.com/minecraft-system-requirements",
+    "imagem": "https://imgs.search.brave.com/kN9OW7vlRY0GIOoEOQ1QzJ97En-bXVqP5JM7xChEKwY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvcnUvZi9mNC9N/aW5lY3JhZnRfQ292/ZXJfQXJ0LnBuZw",
+    "tags": ["Sandbox", "Sobrevivência", "Multiplataforma", "Baixo Requisito GPU", "Criatividade"]
+  },
+  {
+    "nome": "Helldivers 2",
+    "descrição": "Shooter cooperativo caótico pela 'Democracia Gerenciada'. Requer um PC intermediário para lidar com a ação intensa.",
+    "ano": "2024",
+    "link": "https://www.pcgamebenchmark.com/helldivers-2-system-requirements",
+    "imagem": "https://imgs.search.brave.com/uV924PRTfVjLpkolLP6Kb2RbGWuG-EGGeJTOcdVZPGc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjZy5jb20v/bWVkaWEvdHNfb3Jp/Zy8yMjA2Mi53ZWJw",
+    "tags": ["Shooter Cooperativo", "Serviço ao Vivo", "Requer Servidores Estáveis", "Ação Tática", "Multiplayer Intenso"]
+  },
+  {
+    "nome": "Alan Wake 2",
+    "descrição": "Survival horror psicológico com narrativa complexa. É um dos jogos mais pesados, exigindo um PC high-end.",
+    "ano": "2023",
+    "link": "https://www.pcgamebenchmark.com/alan-wake-2-system-requirements",
+    "imagem": "https://imgs.search.brave.com/wyhsW7wfteH-h16AD9ELLMby63V5i4EB-B29RhlEHHw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/cXVhbC0lQzMlQTkt/YS1vcGluaSVDMyVB/M28tZGUtdm9jJUMz/JUFBcy1zb2JyZS1h/bGFuLXdha2UtMi12/MC1qZmNuY2h6eHp2/c2QxLmpwZWc_YXV0/bz13ZWJwJnM9N2Jl/YmFjYWQ0NDgzYzI2/ZGVmNmE1OTcyMDFj/MmI1NjkwNmZlYzA0/Yg",
+    "tags": ["Survival Horror", "Thriller Psicológico", "Requer Mesh Shaders", "Gráficos Next-Gen", "Narrativa Complexa"]
+  },
+  {
+    "nome": "XCOM 2",
+    "descrição": "Estratégia tática por turnos contra invasores alienígenas. Roda bem em computadores de entrada a intermediários.",
+    "ano": "2016",
+    "link": "https://www.pcgamebenchmark.com/xcom-2-system-requirements",
+    "imagem": "https://imgs.search.brave.com/wTpksQXJxev9yDYxLiLSEx-ReEbwLu4NIiLRi2zofUE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk5qRmtaV1Zo/TTJZdFlUZzJPQzAw/TmpOa0xUZ3hObUV0/TlRjME0yUm1NV1V5/T0dJd1hrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["Estratégia Tática", "Sci-Fi", "Baseado em Turnos", "Exige Planejamento", "Permadeath"]
+  },
+  {
+    "nome": "Sea of Thieves",
+    "descrição": "Aventura pirata em mundo compartilhado. Com seu estilo cartunesco, é ideal para PCs de entrada a intermediários.",
+    "ano": "2018",
+    "link": "https://www.pcgamebenchmark.com/sea-of-thieves-system-requirements",
+    "imagem": "https://imgs.search.brave.com/7qGqHpTK6w-Pr-OMPEvsYeduzXgOkaZsRGcEhledeJs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk4yUTVPV0kx/T0RrdE5UWXdNeTAw/WVdSaExUZzBZakF0/TnpGbE4yUmxZVGxt/TVdNelhrRXlYa0Zx/Y0djQC5qcGc",
+    "tags": ["Mundo Compartilhado", "Aventura Pirata", "Estilo Cartunesco", "Multiplayer", "Serviço Contínuo"]
+  },
+  {
+    "nome": "Death Stranding",
+    "descrição": "Ação e exploração em um mundo pós-apocalíptico. Requer um PC intermediário a high-end para sua beleza visual.",
+    "ano": "2019",
+    "link": "https://www.pcgamebenchmark.com/death-stranding-system-requirements",
+    "imagem": "https://imgs.search.brave.com/OxXwTAsGPT543f2fInV82N-SPT9XfrR-aAlcAl0lM-M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvZGVh/dGgtc3RyYW5kaW5n/LXBob25lLXc4eGpu/OHV5MTJldG54cG4u/anBn",
+    "tags": ["Ação", "Exploração", "Requisitos de VRAM Elevados", "Narrativa Complexa", "Pós-Apocalíptico"]
+  }
+]
